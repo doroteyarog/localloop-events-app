@@ -1,0 +1,141 @@
+{
+  "events": [
+    {
+      "id": "evt-201",
+      "title": "Responsive CSS Grid & Container Queries Workshop",
+      "summary": "Hands-on lab covering fluid typography, CSS Grid subgrid, and mobile-first layout patterns for modern web apps.",
+      "category": "Tech & Code",
+      "mode": "In-Person",
+      "location": "Canary Wharf Innovation Lab, Room 3B",
+      "date": "2026-12-15",
+      "time": "14:00",
+      "host": "Rohan Verma",
+      "capacity": 25,
+      "bannerTheme": "emerald",
+      "attendees": [
+        "Chloe Mills",
+        "Arjun Mehta",
+        "Samira Khan",
+        "Toby Grant"
+      ],
+      "questions": [
+        {
+          "id": "q-1",
+          "author": "Chloe Mills",
+          "message": "Do we need to bring our own laptops with VS Code installed?",
+          "createdAt": "2026-12-06T11:20:00.000Z"
+        }
+      ],
+      "createdAt": "2026-12-01T09:00:00.000Z"
+    },
+    {
+      "id": "evt-202",
+      "title": "UI/UX Portfolio Critique & Coffee Social",
+      "summary": "Bring your Figma prototypes or live React projects for friendly peer feedback over freshly brewed coffee.",
+      "category": "Design",
+      "mode": "In-Person",
+      "location": "Docklands Roastery Lounge",
+      "date": "2026-12-18",
+      "time": "17:30",
+      "host": "Hannah Brooks",
+      "capacity": 18,
+      "bannerTheme": "terracotta",
+      "attendees": [
+        "Nadia Ali",
+        "Ben Carter",
+        "Kiran Das"
+      ],
+      "questions": [],
+      "createdAt": "2026-12-02T12:30:00.000Z"
+    },
+    {
+      "id": "evt-203",
+      "title": "Express.js REST APIs: Live Coding Clinic",
+      "summary": "Learn clean routing, middleware error handling, and JSON persistence for full-stack JavaScript applications.",
+      "category": "Tech & Code",
+      "mode": "Online",
+      "location": "Zoom / Discord Stage",
+      "date": "2026-12-20",
+      "time": "19:00",
+      "host": "Devon Clarke",
+      "capacity": 60,
+      "bannerTheme": "ocean",
+      "attendees": [
+        "Rohan Verma",
+        "Maya Lin",
+        "Zaid Shaikh",
+        "Ella Stone",
+        "Omar Farooq"
+      ],
+      "questions": [
+        {
+          "id": "q-2",
+          "author": "Maya Lin",
+          "message": "Will the starter GitHub repo be shared before the session?",
+          "createdAt": "2026-12-07T16:45:00.000Z"
+        }
+      ],
+      "createdAt": "2026-12-03T15:00:00.000Z"
+    },
+    {
+      "id": "evt-204",
+      "title": "Sunset Thames Walk & Street Photography",
+      "summary": "A relaxed golden-hour photography walk along the Thames path. Smartphone and DSLR photographers all welcome.",
+      "category": "Photography",
+      "mode": "In-Person",
+      "location": "Greenwich Pier Entrance",
+      "date": "2026-12-22",
+      "time": "15:30",
+      "host": "Sofia Mendes",
+      "capacity": 15,
+      "bannerTheme": "amber",
+      "attendees": [
+        "Lucas Roy",
+        "Priya Sharma"
+      ],
+      "questions": [],
+      "createdAt": "2026-12-04T10:15:00.000Z"
+    },
+    {
+      "id": "evt-205",
+      "title": "Indie Game Dev & Blender 3D Showcase",
+      "summary": "Demo your latest 3D scenes, shaders, or browser mini-games and exchange tips with fellow creators.",
+      "category": "Creative",
+      "mode": "Online",
+      "location": "Google Meet Live",
+      "date": "2026-12-27",
+      "time": "18:00",
+      "host": "Arjun Mehta",
+      "capacity": 40,
+      "bannerTheme": "plum",
+      "attendees": [
+        "Hannah Brooks",
+        "Devon Clarke",
+        "Toby Grant"
+      ],
+      "questions": [],
+      "createdAt": "2026-12-05T18:00:00.000Z"
+    },
+    {
+      "id": "evt-206",
+      "title": "Morning 5K Riverside Run Club",
+      "summary": "Beginner-friendly social 5K pace group followed by stretching and smoothies. No pace pressure!",
+      "category": "Wellness",
+      "mode": "In-Person",
+      "location": "Jubilee Park Fountain",
+      "date": "2026-12-29",
+      "time": "08:00",
+      "host": "Samira Khan",
+      "capacity": 30,
+      "bannerTheme": "forest",
+      "attendees": [
+        "Chloe Mills",
+        "Omar Farooq",
+        "Sofia Mendes",
+        "Kiran Das"
+      ],
+      "questions": [],
+      "createdAt": "2026-12-06T08:30:00.000Z"
+    }
+  ]
+}
