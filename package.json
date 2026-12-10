@@ -1,0 +1,17 @@
+{
+  "name": "localloop-events-app",
+  "version": "1.0.0",
+  "description": "LocalLoop - Multi-Device Community Events & Meetups SPA (React + Express.js)",
+  "scripts": {
+    "setup": "npm install && npm --prefix server install && npm --prefix client install",
+    "dev": "concurrently -n API,WEB -c green,yellow \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
